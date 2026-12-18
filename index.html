@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10263c">
+    <meta name="description" content="Vértice Ingeniería: demostración de una web corporativa para servicios de ingeniería, construcción y supervisión técnica.">
+    <title>Vértice Ingeniería y Construcción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/funciones.js" defer></script>
+</head>
+<body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+        <nav class="contenedor navegacion" aria-label="Navegación principal">
+            <a class="marca" href="#inicio" aria-label="Vértice Ingeniería, inicio">
+                <span class="marca-trazo" aria-hidden="true"></span>
+                <span class="marca-texto">VÉRTICE<small>INGENIERÍA Y CONSTRUCCIÓN</small></span>
+            </a>
+            <div class="enlaces">
+                <a href="#servicios">Servicios</a>
+                <a href="#metodo">Metodología</a>
+                <a class="boton boton-cabecera" href="#cotizar">Cotizar proyecto</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <section id="inicio" class="portada">
+            <img class="portada-imagen" src="imagenes/edificio.webp" alt="Edificio moderno de hormigón y vidrio en un entorno urbano" width="1500" height="844" fetchpriority="high">
+            <div class="contenedor portada-contenido">
+                <p class="subtitulo subtitulo-claro">INGENIERÍA Y CONSTRUCCIÓN</p>
+                <h1>Del proyecto<br>a la obra.</h1>
+                <p>Diseño, construcción y supervisión técnica con un proceso claro, desde la evaluación inicial hasta la entrega.</p>
+                <a href="#cotizar" class="boton boton-acento">Solicitar cotización</a>
+            </div>
+        </section>
+
+        <section id="servicios" class="seccion servicios">
+            <div class="contenedor">
+                <div class="encabezado">
+                    <div>
+                        <p class="subtitulo">NUESTROS SERVICIOS</p>
+                        <h2>Soluciones para cada etapa.</h2>
+                    </div>
+                    <p>Un enfoque integral para definir, ejecutar y supervisar proyectos de ingeniería.</p>
+                </div>
+                <div class="lista-servicios">
+                    <article class="servicio">
+                        <h3>Diseño e ingeniería</h3>
+                        <p>Definición técnica, planificación y evaluación del alcance antes de iniciar la ejecución.</p>
+                        <ul>
+                            <li>Desarrollo de propuestas técnicas</li>
+                            <li>Coordinación de diseño</li>
+                            <li>Planificación de recursos</li>
+                        </ul>
+                        <a class="enlace-servicio" href="#cotizar" data-servicio="Diseño e ingeniería">Consultar este servicio</a>
+                    </article>
+                    <article class="servicio">
+                        <h3>Construcción</h3>
+                        <p>Organización y ejecución de las actividades de obra conforme a los objetivos del proyecto.</p>
+                        <ul>
+                            <li>Programación de actividades</li>
+                            <li>Coordinación de equipos</li>
+                            <li>Control de avance</li>
+                        </ul>
+                        <a class="enlace-servicio" href="#cotizar" data-servicio="Construcción">Consultar este servicio</a>
+                    </article>
+                    <article class="servicio">
+                        <h3>Supervisión técnica</h3>
+                        <p>Seguimiento documentado de cada etapa para facilitar la revisión de entregables y decisiones.</p>
+                        <ul>
+                            <li>Revisión de procedimientos</li>
+                            <li>Verificación de entregables</li>
+                            <li>Reportes de seguimiento</li>
+                        </ul>
+                        <a class="enlace-servicio" href="#cotizar" data-servicio="Supervisión técnica">Consultar este servicio</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="metodo" class="seccion metodo">
+            <div class="contenedor metodo-contenido">
+                <div class="metodo-imagen">
+                    <img src="imagenes/equipo.webp" alt="Dos profesionales de ingeniería revisando planos en una oficina de obra" width="1440" height="960" loading="lazy">
+                </div>
+                <div>
+                    <p class="subtitulo">METODOLOGÍA</p>
+                    <h2>Un proceso de trabajo ordenado.</h2>
+                    <ol class="etapas">
+                        <li>
+                            <div><h3>Diagnóstico y alcance</h3><p>Definición de la necesidad, objetivos y condiciones del proyecto.</p></div>
+                        </li>
+                        <li>
+                            <div><h3>Propuesta técnica</h3><p>Evaluación de alternativas, recursos necesarios y entregables.</p></div>
+                        </li>
+                        <li>
+                            <div><h3>Planificación y ejecución</h3><p>Coordinación de actividades y seguimiento del alcance acordado.</p></div>
+                        </li>
+                        <li>
+                            <div><h3>Revisión y entrega</h3><p>Verificación de resultados y documentación de las etapas.</p></div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="cotizar" class="seccion cotizacion">
+            <div class="contenedor cotizacion-contenido">
+                <div class="cotizacion-texto">
+                    <p class="subtitulo subtitulo-claro">CONTACTO</p>
+                    <h2>Hablemos de tu proyecto.</h2>
+                    <p>Indica el servicio que necesitas y comparte una descripción general del proyecto para preparar una consulta.</p>
+                    <p class="aviso">Esta es una demostración de portafolio. No se enviará información a ninguna empresa ni se realizará una cotización real.</p>
+                </div>
+
+                <form id="formulario-cotizacion" class="formulario">
+                    <div class="campo">
+                        <label for="nombre">Nombre o empresa</label>
+                        <input id="nombre" type="text" placeholder="Ej. Empresa de ejemplo" maxlength="100" autocomplete="off" required>
+                    </div>
+                    <div class="campo">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="Diseño e ingeniería">Diseño e ingeniería</option>
+                            <option value="Construcción">Construcción</option>
+                            <option value="Supervisión técnica">Supervisión técnica</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="descripcion">Descripción del proyecto</label>
+                        <textarea id="descripcion" rows="4" maxlength="1000" placeholder="Indica el objetivo, alcance o tipo de obra..." required></textarea>
+                    </div>
+                    <button id="preparar" class="boton boton-acento" type="submit" disabled>Preparar consulta de prueba</button>
+                    <p id="estado" class="estado" role="status"></p>
+                    <div id="resultado" class="resultado" hidden>
+                        <label for="resumen">Resumen de la consulta</label>
+                        <textarea id="resumen" rows="6" readonly></textarea>
+                        <button id="copiar" class="boton boton-secundario" type="button">Copiar resumen</button>
+                    </div>
+                    <noscript><p>Activa JavaScript para preparar la consulta de demostración.</p></noscript>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <a class="marca marca-pie" href="#inicio" aria-label="Vértice Ingeniería, volver al inicio">
+                <span class="marca-trazo" aria-hidden="true"></span>
+                <span class="marca-texto">VÉRTICE<small>INGENIERÍA Y CONSTRUCCIÓN</small></span>
+            </a>
+            <p>Proyecto conceptual de portafolio · Empresa ficticia</p>
+            <a href="#inicio">Volver al inicio</a>
+        </div>
+    </footer>
+</body>
+</html>
